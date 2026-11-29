@@ -1,0 +1,39 @@
+*Startup Advisory — Day 16: ICAI Valuation Standards and Report Structuring*
+
+*1. The Core Concept*
+Valuation is not just financial modeling; it is an opinion governed by professional standards. ICAI issued the ICAI Valuation Standards (IVS) to standardise valuation practices in India. Key standards include:
+- IVS 101: Definitions
+- IVS 102: Valuation Bases (e.g., Fair Value, Liquidation Value, Participant Specific Value)
+- IVS 103: Valuation Approaches and Methods (Market, Income, Cost)
+- IVS 201: Business Valuation
+- IVS 202: Intangible Assets
+- IVS 301: Financial Instruments
+
+A standard valuation report must document:
+- Identity of client, purpose, and appointing authority.
+- Valuation date vs. report date.
+- Valuation base and premise (e.g., going concern).
+- Scope of work, information relied on, and limitations.
+- Valuation methods considered, applied, and rejected, with explicit reasons.
+- Working assumptions, discount rates, and sensitivity analysis.
+- Value conclusion and standard caveats.
+
+*2. The Practical Angle*
+Startups need valuation reports for angel funding, Section 56(2)(viib) / Section 68 (under Income-tax Act, 2025: unverified — check the official source), Companies Act private placements, and sweat equity.
+- Role: Drafting valuation memos, supporting a Registered Valuer (RV), or issuing reports where eligible.
+- Indicative fee range: INR 25,000 to INR 75,000 for seed-stage rounds, scaling with complexity.
+
+*3. Common Pitfalls*
+- Mismatch between valuation date (financial position date) and report date (signing date).
+- Blindly using management projections without sanity checks or source attribution.
+- Omitting reasons why market or cost approaches were rejected.
+
+*4. Today's Action*
+Audit your firm's standard valuation report template to confirm it covers the mandatory disclosures under IVS 102 and IVS 103.
+
+*5. Digital Rupee Today*
+_KYC and AML for e₹_: RBI structures Central Bank Digital Currency (e₹) wallets in tiers. Low-value retail wallets may operate with minimal verification, while full-scale business wallets require full KYC linked to bank accounts. All intermediary banks must monitor e₹ flows under the Prevention of Money Laundering Act (PMLA). For startups, holding merchant e₹ wallets requires regular AML audit readiness. (No new RBI circular verified in the last 30 days).
+
+*Sources:*
+- https://www.icai.org
+- https://www.rbi.org.in
