@@ -1,0 +1,41 @@
+*Startup Advisory — Day 17: DCF Valuation for Startups*
+
+Discounted Cash Flow (DCF) is the primary valuation methodology required under RBI/FEMA regulations for cross-border funding and widely accepted under Companies Act, 2013 provisions for private placements.
+
+*Key DCF Components for Startups:*
+- *Free Cash Flow to Firm (FCFF):* EBITDA - Taxes - Net Working Capital Change - CapEx.
+- *Discount Rate (WACC / Cost of Equity):* Mature firms use 10-12%, but startups require 20-35% to reflect execution, operational, and liquidity risks.
+- *Forecast Period:* Typically 3 to 5 years (beyond 5 years becomes highly speculative).
+- *Terminal Value (TV):* Capitalized value beyond explicit forecast period using Gordon Growth Model: [FCFF5 * (1 + g)] / (WACC - g).
+
+*DCF Math Example:*
+- Year 1 FCFF: - ₹20 L (PV at 25%: - ₹16.00 L)
+- Year 2 FCFF: ₹10 L (PV at 25%: ₹6.40 L)
+- Year 3 FCFF: ₹40 L (PV at 25%: ₹20.48 L)
+- Year 4 FCFF: ₹80 L (PV at 25%: ₹32.77 L)
+- Year 5 FCFF: ₹120 L (PV at 25%: ₹39.32 L)
+- Explicit PV Sum: ₹82.97 L
+- Terminal Value (g = 5%): ₹630 L -> PV of TV: ₹206.44 L
+- Enterprise Value: ₹289.41 L
+- Net Cash added: ₹10.59 L
+- Equity Value: ₹300.00 L (₹3 Crore)
+- Per Share (1,00,000 shares): ₹300 per share.
+
+*Practical CA Angle:*
+- *Services:* Valuation reports under Companies Act 2013 (Sec 62(1)(c)) and FEMA FDI rules. Note: Angel Tax under Section 56(2)(viib) was abolished from AY 2025-26, but FEMA pricing guidelines still require DCF valuation for foreign inflows.
+- *Indicative Fees:* ₹25,000 to ₹75,000 for seed-stage startups; ₹75,000 to ₹2,00,000+ for Series A rounds (indicative only).
+
+*Watch-outs:*
+- Do not use corporate WACC (10-12%) for early-stage startups.
+- Do not let Terminal Value exceed 80% of total Enterprise Value without strong justification.
+- Avoid treating EBITDA as Cash Flow—always deduct CapEx and working capital increases.
+
+*Digital Rupee Today:*
+RBI's e₹ bears zero interest because it is designed as a direct digital equivalent of physical currency. Paying interest on e₹ would risk pulling deposits away from commercial banks, disturbing financial stability. CAs should treat e₹ balances as cash equivalents without interest accrual.
+
+*Today's Client-Getting Action:*
+Post an educational note on LinkedIn breaking down why early-stage startups use 20%-35% discount rates in valuation models.
+
+Sources:
+- RBI Master Direction - Foreign Investment in India: https://www.rbi.org.in
+- MCA Companies Act Valuation Rules: https://www.mca.gov.in
