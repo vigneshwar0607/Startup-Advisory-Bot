@@ -1,0 +1,35 @@
+*Day 18: VC and First Chicago Methods*
+
+Today we move beyond DCF to methods actually used by investors.
+
+*1. VC Method*
+Investors work backward. They estimate what the company will be worth at "exit" (IPO or acquisition) in 5-7 years. 
+- Post-money Valuation = Expected Exit Value / Expected ROI (e.g., 10x).
+- Pre-money Valuation = Post-money - New Investment.
+It is blunt but reflects how VCs think about "returning the fund."
+
+*2. First Chicago Method*
+This is a hybrid of DCF and the VC method. Instead of one number, you build three scenarios:
+- *Success (Best Case):* High growth, high exit multiple.
+- *Survival (Base Case):* Moderate growth.
+- *Failure (Worst Case):* Liquidation or fire sale.
+You assign a probability to each (e.g., 20% Success, 50% Survival, 30% Failure). The valuation is the weighted average of all three.
+
+*Practical CA Angle*
+- *Service:* Pitch deck valuation support and "Investor Readiness" reports.
+- *Deliverables:* A dynamic Excel model showing these scenarios.
+- *Fees:* ₹40,000 to ₹85,000 (indicative) depending on the complexity of the business model.
+
+*Watch-outs*
+- *Double Counting:* Don't discount the cash flows at a high rate AND use a high target ROI in the VC method. 
+- *Optimism Bias:* Founders always over-weight the "Success" scenario. As a CA, your job is to keep the "Failure" probability realistic.
+
+*Digital Rupee Today*
+RBI manages e₹-R (Retail) through limits to prevent sudden outflows from bank deposits. Currently, individual wallets often have tiered transaction limits (e.g., ₹1,00,000 per day, unverified) similar to UPI, though no formal "holding limit" is strictly enforced to allow for cash-like fungibility. Startups need to track these limits if they plan to use e₹ for high-value B2B vendor payments.
+
+*Quick Quiz*
+1. In the VC method, if the Exit Value is ₹500 Cr and the VC wants a 10x return, what is the Post-money valuation? (Ans: ₹50 Cr).
+2. Which method uses probability weighting? (Ans: First Chicago).
+3. Does the VC method focus on current book value? (Ans: No, it focuses on future exit value).
+
+*Sources:* startupindia.gov.in, rbi.org.in
