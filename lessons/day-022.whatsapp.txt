@@ -1,0 +1,30 @@
+*Startup Advisory — Day 22: Valuing CCPS, CCDs, CNs, and iSAFE Notes*
+
+Founders love convertible instruments because they defer valuation arguments until a priced round. As a CA, you must ensure that contract mechanics do not violate the Companies Act, 2013 or FEMA NDI Rules.
+
+*1. The Core Instruments*
+- *CCPS (Compulsorily Convertible Preference Shares):* The venture capital standard in India. Issued under Section 42 and Section 62. Valued via DCF (by a Merchant Banker or Registered Valuer). FEMA Rule 21 mandates that the conversion price cannot fall below the fair market value (FMV) determined at the time of issue.
+- *CCDs (Compulsorily Convertible Debentures):* Treated as equity for FEMA purposes if compulsorily convertible. Requires creation of a debenture redemption reserve (unless exempt) and compliance with Section 71.
+- *Convertible Notes (CNs):* Only DPIIT-recognised startups can issue CNs (min INR 25 lakh in a single tranche, convertible or repayable within up to 10 years under the Companies Deposit Rules). Foreign non-resident investment in CNs is permitted under FEMA NDI Schedule III.
+- *iSAFE Notes (India SAFE):* The US SAFE cannot exist as an uncertificated contract under Indian company law. 100X.VC structured iSAFE as a CCPS carrying a nominal coupon (e.g., 0.0001%), converting into equity in the next round at a discount or valuation cap.
+
+*2. Conversion Mechanics*
+Most convertibles convert at:
+Conversion Price = Minimum of:
+1. Valuation Cap / Fully Diluted Capital, OR
+2. Next Round Price * (1 - Discount Rate, typically 15-20%)
+_FEMA Floor Rule:_ For non-resident investors, the eventual conversion price cannot be lower than the FMV at original issuance. You cannot grant a discount that drops the price below the original issue-date floor.
+
+*3. Typical CA Practice Scope*
+- Issuing valuation certificates under FEMA NDI Rules / Companies Act.
+- Drafting or vetting the capitalization table modeling conversion scenarios (Cap vs Discount).
+- Deliverables: Valuation report + conversion sensitivity model.
+- Indicative fee range: INR 35,000 to INR 75,000 per instrument valuation.
+
+*4. Digital Rupee today*
+No new RBI circular or data release verified in the past 30 days as of 05 December 2026.
+_Risk of bank disintermediation:_ If retail users and businesses shift large balances from bank deposits into central bank digital currency (e₹), commercial banks lose their low-cost CASA base. This shrinks their lending capacity and increases credit costs for startups.
+
+Sources:
+- RBI FEMA NDI Rules: https://rbi.org.in
+- Startup India Regulatory Framework: https://www.startupindia.gov.in
