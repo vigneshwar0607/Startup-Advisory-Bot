@@ -1,0 +1,33 @@
+*Day 23: ESOP Valuation, Ind AS 102 & Perquisite FMV*
+
+Founders often confuse the two distinct valuations required for Employee Stock Option Plans (ESOPs):
+
+*1. Accounting Valuation (Ind AS 102 / ICAI Guidance Note)*
+- *When:* Measured at *Grant Date*.
+- *What:* Fair value of the *option* itself (not just the underlying share).
+- *Method:* Black-Scholes-Merton (BSM) or Binomial models. Inputs: share price at grant, exercise price, expected volatility, risk-free rate, expected term, dividend yield.
+- *Treatment:* The total grant-date fair value is amortized as an employee compensation expense in the P&L across the vesting period on a graded or straight-line basis, with a corresponding credit to Share-Based Payment Reserve.
+- Non-Ind AS entities follow the ICAI Guidance Note on Accounting for Employee Share-based Payments (which permits intrinsic value or fair value, though fair value is strongly recommended and widely expected).
+
+*2. Tax Valuation: Perquisite under Income-tax Act*
+- *When:* Measured at *Exercise Date*.
+- *What:* Fair value of the *underlying equity share* minus exercise price paid by the employee. This spread is taxable as salary perquisite under Section 17(2)(vi) of the Income-tax Act, 1961 (and equivalent provisions under Income-tax Act, 2025).
+- *Rule:* For unlisted companies, Rule 3(8) of the Income-tax Rules mandates that this valuation must be performed by a *SEBI-registered Category-I Merchant Banker*. An IBBI Registered Valuer report is *not* legally valid for Rule 3(8).
+- *Startup Relief:* For eligible startups recognized under Section 80-IAC, TDS under Section 192(1C) is deferred until 14 days after the earliest of: 48 months from end of relevant AY, date of employee exit, or date of share sale.
+
+*Common Traps to Flag to Clients*
+- Relying on a CA or IBBI Valuer for the perquisite tax valuation instead of a Category-I Merchant Banker.
+- Failing to adjust option expense when employees leave before vesting (forfeiture credit).
+- Valuing at exercise date instead of grant date for P&L accounting.
+
+*Indicative Practice Fees*
+- ESOP Grant Date Valuation + Amortization Schedule: Rs 35,000 to Rs 65,000.
+- Merchant Banker perquisite FMV certification: Rs 40,000 to Rs 80,000 (often sub-contracted or coordinated).
+
+*Digital Rupee Today*
+No major RBI e₹ operational press releases were issued in the past 30 days.
+*CBDC and Monetary Policy:* RBI designed retail e₹ as a non-interest-bearing digital token. If CBDC paid interest, commercial bank deposits could migrate directly to the central bank during market panic (disintermediation), undermining bank credit creation and monetary transmission. For startups, non-interest e₹ serves purely as a settlement and transactional layer, not a yield asset.
+
+Sources:
+- https://www.mca.gov.in
+- https://incometaxindia.gov.in
