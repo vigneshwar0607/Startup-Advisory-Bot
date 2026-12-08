@@ -1,0 +1,30 @@
+*Day 25/90: Startup Valuation Triangulation & Reconciliation*
+
+Relying on a single valuation method exposes a startup to regulatory pushback and investor skepticism. Triangulation synthesizes the Income, Market, and Asset approaches into a credible value range.
+
+*The Core Triangulation Logic*
+- *Income Approach (DCF):* Forward-looking; reflects long-term business model economics, but depends heavily on growth, terminal value, and discount rate assumptions.
+- *Market Approach (Comparable Multiples):* Market-facing; uses forward EV/Revenue or EV/ARR multiples from comparable listed peers or private funding rounds (adjusted for size, illiquidity, and geography).
+- *Cost/Asset Approach (NAV):* Backward-looking; values net identifiable assets. For early-stage tech startups, it sets the absolute liquidation floor, rarely the fair market value.
+
+*Reconciliation Framework*
+Do not simply average the three methods. Assign explicit weights based on business maturity and data reliability:
+- Early-stage/Pre-profit: Heavy weight on DCF (e.g., 60%), moderate on Market Multiples (e.g., 40%), 0% on Book Value.
+- Document reasons for discounting or excluding outliers.
+
+*Practical Statutory Touchpoints*
+- *FEMA NDI Rules 2019 (Rule 21):* Equity issues or transfers to non-residents must not occur below fair value computed via internationally accepted pricing methodology by a SEBI Registered Merchant Banker or a Chartered Accountant.
+- *Companies Act 2013 (Section 62(1)(c)):* Preferential allotment requires a Registered Valuer report under IBBI standards.
+- Note: Angel tax under Section 56(2)(viib) of the Income-tax Act, 1961 was abolished with effect from AY 2025-26, but FMV documentation remains vital under Section 56(2)(x) and transfer pricing provisions.
+
+*Indicative CA Practice Fee*
+- Comprehensive triangulation and RV/CA report: Rs 50,000 to Rs 1,50,000 depending on stage and complexity.
+
+*Digital Rupee (e₹) Today*
+- *News:* RBI pilot continues expansion into interbank money markets and cross-border sandbox trials; no new circular in the last 30 days (unverified — check rbi.org.in).
+- *Audit Evidence for e₹:* Unlike traditional bank statements downloaded from core banking, e₹ transactions reside on a distributed ledger / token ledger. CAs verify balances via authorized digital wallet transaction statements, cryptographic transaction hashes, and bank-linked wallet settlement registers.
+- *Why it matters:* CAs must reconcile tokenized wallet balances at year-end with client books to verify cash and cash equivalents.
+
+*Sources:*
+- https://rbi.org.in
+- https://ibbi.gov.in
