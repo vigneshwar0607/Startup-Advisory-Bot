@@ -1,0 +1,25 @@
+*Startup Advisory — Day 26: Valuation disputes and lessons from Indian case law*
+
+Valuation litigation in India primarily stems from three fronts: legacy Section 56(2)(viib) scrutiny (angel tax disputes for years prior to its abolition in Finance Act 2024), Companies Act registered valuer disputes, and RBI/FEMA pricing floor challenges. 
+
+*Key principles established by Indian courts and tribunals:*
+
+- *AO cannot substitute their own valuation method or hindsight results:* In landmark rulings such as Bombay HC in _Vodafone M-Pesa_ and various ITAT benches (e.g., _Cinestaan Entertainment_), courts held that Assessing Officers cannot reject Discounted Cash Flow (DCF) merely because actual revenue fell short of projections. Valuation is based on estimates available at the time of valuation, not hindsight.
+- *Assumptions must have an evidentiary basis:* DCF is not an arbitrary exercise. If revenue growth or terminal margins have zero market support, business plans, or past performance backing, tribunals permit the tax authority to discard the report as a work of fiction.
+- *Choice of method lies with the assessee:* Under Rule 11UA(2) (legacy), the company had the option between NAV and DCF. Revenue cannot force NAV upon an assessee that validly elected DCF backed by a merchant banker report.
+- *Companies Act & FEMA alignment:* Under Companies Act 2013 (Section 62/42 read with Rule 13), registered valuer reports can be challenged if material data is withheld or conflict of interest exists. Under FEMA Non-Debt Instruments (NDI) Rules, DCF / internationally accepted valuation methodology sets an entry floor for non-residents; crossing this floor requires adherence to verified pricing.
+
+*Deliverable for CAs:*
+Valuation Dispute Defense Dossier: compiling contemporaneous business plans, term sheets, industry benchmark studies, and signed Management Representation Letters (MRL) to defend past assessments. Indicative fee: INR 40,000 to INR 1,00,000 per assessment matter.
+
+*Watch-outs:*
+- Discrepancy between the valuation report date and the board resolution / allotment date.
+- Absence of an explicit MRL acknowledging management's sole ownership of projections.
+- Relying on CA valuation for FEMA post-2018 (FEMA requires CA or Merchant Banker, but Section 56(2)(viib) DCF strictly required Merchant Banker).
+
+*Digital Rupee today:*
+No new RBI notifications on e-Rupee in the past 30 days. GST treatment for e-Rupee transactions is identical to bank transactions: e-Rupee is legal tender, so invoice values, GST rates, and e-invoicing thresholds apply unchanged. Only record settlement reference numbers as digital wallet transaction IDs.
+
+Sources:
+- incometax.gov.in
+- rbi.org.in
