@@ -1,0 +1,31 @@
+*Startup Advisory — Day 28: Week 4 Valuation & Fintech Revision Quiz*
+
+_Module 2: Valuations — Week 4 Revision & Practice Knowledge Test_
+
+*1. Weekly Concept Recap*
+- *Hybrid Instruments (Day 22):* Valuing CCPS, Convertible Notes, and iSAFE requires valuing underlying equity via DCF/Multiples and applying waterfall/OPM models to factor in liquidation preferences, caps, and conversion discounts.
+- *ESOPs & Ind AS 102 (Day 23):* Share-based payments require Fair Value determination at grant date (Black-Scholes/Binomial). Amortized over vesting period as expense against Share-Based Payment Reserve.
+- *IBBI Registered Valuer (Day 24):* CA with 3 years Post Qualification Experience (PQE) must complete 50-hour training with an RVO (e.g., ICAI RVO) and pass NISM IBBI Valuation Exam (Securities or Financial Assets class) to practice under Section 247 of Companies Act.
+- *Valuation Disputes & Case Law (Day 26):* ITAT rulings emphasize that valuation based on projections cannot be rejected solely because actual business performance differed, provided projections were based on reasonable estimates at valuation date.
+- *Fintech Valuations (Day 27):* Regulatory approvals (RBI Payment Aggregator licenses), float dynamics, transaction take-rates, and compliance frameworks directly dictate cost of equity and terminal value multiples.
+
+*2. Practical CA Takeaway & Fee Ranges*
+- Comprehensive Valuation Mandates (DCF + Multiples + Report): INR 50,000 – INR 2,500,000 (indicative, depending on startup stage and regulatory scope).
+- ESOP Valuation & Accounting Schedule: INR 35,000 – INR 1,500,000 (indicative).
+- IBBI Registered Valuer statutory report: INR 40,000 – INR 3,000,000 (indicative).
+
+*3. Quick Self-Test (Sample)*
+Q: Under Companies Act 2013 Sec 247, who is legally authorized to sign a valuation report for allotment of shares?
+A: Only an IBBI Registered Valuer registered in the Securities or Financial Assets (SFA) class.
+
+*4. Digital Rupee today*
+No fresh statistical update released by RBI in the last 30 days (as of 11 December 2026). RBI continues retail and wholesale e₹ pilots across participating banks, testing offline functionality and programmability. Fintechs building payment infrastructure integrated with CBDC ledger require specialized valuation models accounting for lower merchant acquirer take-rates and zero-interchange regimes.
+
+*5. Today's Action*
+Draft a 1-page reference chart matching compliance requirements (Companies Act Sec 62(1)(c) vs Income Tax Rule 11UA) to the mandated valuer registration type to prevent wrong signer rejections.
+
+Sources:
+- https://www.mca.gov.in/
+- https://www.ibbi.gov.in/
+
+_Note: The Income-tax Act, 2025 comes into effect on 1 April 2026. Verify section mappings for future statutory filings._
