@@ -1,0 +1,36 @@
+*Day 30: Friends & Family Funding, Deposit Traps & Convertible Notes*
+
+Founders often take casual money from friends and family to bootstrap. As their CA, you must stop them from stepping into severe Companies Act violations.
+
+*1. The Deposit Trap (Section 73)*
+- A private company *cannot* accept unsecured loans from friends. Doing so constitutes an illegal public deposit under Section 73/76.
+- Permitted exemptions:
+  a) Loan from a Director or a Director's relative (for private companies), provided the lender submits a written declaration that the money is from their own funds, not borrowed. Disclose this in DPT-3 and the Board's report.
+  b) Loans from ordinary friends are strictly prohibited unless converted into permitted securities.
+
+*2. Private Placement Route (Section 42 & Rule 14)*
+- If friends take equity or preference shares:
+  - Max 200 persons per financial year per security type.
+  - Valuation report from a Registered Valuer (mandatory).
+  - Special Resolution in EGM (file MGT-14 within 30 days).
+  - Issue private placement offer letter in Form PAS-4.
+  - Funds must come from the subscriber's bank account into a separate bank account; cannot be used until allotment.
+  - File return of allotment in Form PAS-3 within 15 days of allotment.
+
+*3. The Convertible Note Lifeline for DPIIT Startups*
+- Under Rule 2(1)(c)(xvii) of Companies (Acceptance of Deposits) Rules, 2014:
+  - DPIIT-recognized startups can issue a "Convertible Note" of *at least INR 25 lakh in a single tranche* to a single person.
+  - Repayable or convertible into equity within 10 years from the date of issue.
+  - This is completely exempt from deposit rules.
+  - Note: If an individual friend cannot invest INR 25 lakh in one go, they cannot use the convertible note route.
+
+*CA Service & Indicative Fees:*
+- Structuring seed rounds, drafting offer letters, PAS-3, DPT-3 filings, and valuer coordination: INR 25,000 to INR 60,000 per round.
+
+*Digital Rupee today:*
+- No new RBI circulars on e₹ issued over the last 30 days (as of mid-December 2026).
+- *Client FAQ: Should my business accept e₹?* Yes, if retail-facing. Settlement is instant on RBI's ledger with zero merchant discount rate (MDR) friction, unlike credit cards or payment gateways. For B2B seed rounds, settlement remains standard RTGS/NEFT through commercial banks.
+
+Sources:
+- mca.gov.in (Companies Act 2013, ss. 42 & 73)
+- startupindia.gov.in (Convertible Note exemptions)
