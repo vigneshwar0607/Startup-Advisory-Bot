@@ -1,0 +1,27 @@
+*Day 31/90: Angel Investors, Networks, and SEBI Angel Funds*
+
+When a startup raises an angel round, founders often conflate three distinct structures: solo angels, angel networks, and SEBI-registered Angel Funds. As a CA, advising on the right route protects their cap table and ensures statutory compliance under Companies Act and SEBI rules.
+
+*1. Direct Angels vs Networks vs Angel Funds*
+- *Direct Angel:* An individual investing personal capital directly into equity or CCPS. Simple, but having 15-20 individual angels quickly clutters the cap table and burns through the 200-person private placement limit under Section 42 of the Companies Act, 2013.
+- *Angel Networks:* Groups like Chennai Angels or Indian Angel Network. Historically, members invested directly on their own PAN, resulting in 20 distinct names on the MCA portal and SHA signings.
+- *Angel Funds (SEBI Category I AIF):* A pooled investment vehicle under Chapter III-A of SEBI (AIF) Regulations, 2012. The network sets up or uses an Angel Fund. The fund invests as a single legal entity on the cap table, executing one subscription agreement.
+
+*2. Angel Fund Regulatory Essentials (SEBI AIF Regulations)*
+- *Sub-category:* Angel Fund is a sub-category of Venture Capital Fund under Category I AIF.
+- *Eligible Investors:* "Angel Investors" who are individuals with minimum tangible net worth of Rs. 2 crore (excluding primary residence) with early-stage investment or senior management experience, or body corporates with net worth of Rs. 10 crore.
+- *Ticket Sizes:* An investor typically commits a minimum of Rs. 25 lakh over maximum 5 years (check SEBI regulations for recent consultation amendments). Investment into a startup ranges from Rs. 25 lakh up to Rs. 10 crore.
+- *Investee Qualifications:* Must be a startup under DPIIT criteria, incorporated not more than 10 years ago, turnover below Rs. 100 crore, and not promoted by or related to the angel investors.
+
+*3. Practical CA Deliverables*
+- Cap-table structuring and assessing whether to admit angels directly or route via an AIF syndicate.
+- Private placement compliance under Section 42 (Form PAS-4, PAS-5, PAS-3).
+- Valuations and CS documentation review.
+- Indicative fee: Rs. 40,000 to Rs. 1,00,000 for end-to-end angel round closing documentation and MCA filings.
+
+*Digital Rupee today*
+RBI reported no new regulatory updates on e₹ in the last 30 days. Why did RBI issue e₹? A deeper look: e₹ is direct sovereign liability sitting on a distributed ledger, eliminating inter-bank settlement risk, reducing physical cash logistics costs, and providing programmable rails without relying on commercial bank solvency.
+
+Official sources:
+- SEBI AIF Regulations: https://www.sebi.gov.in
+- RBI Digital Rupee: https://www.rbi.org.in
