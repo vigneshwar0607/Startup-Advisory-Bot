@@ -1,0 +1,32 @@
+*Startup Advisory — Day 33: State and Central Grants for Tamil Nadu Startups*
+
+*1. Today in one line*
+Grants like TANSEED and SISFS provide essential non-dilutive seed capital; CAs play a vital role in eligibility checks, financial projections, and Utilization Certificates (UCs).
+
+*2. Key Concepts*
+- *TANSEED (StartupTN):* Offers up to Rs 10 Lakhs seed grant for early-stage TN startups (DPIIT registered, registered office in TN). Special schemes exist for SC/ST founders and green tech.
+- *SISFS (Startup India):* Delivered via approved incubators (e.g. IIT Madras Incubation Cell). Offers up to Rs 20 Lakhs grant for prototype/POC and up to Rs 50 Lakhs convertible debt/loan for commercialisation.
+- *NIDHI-PRAYAS / BIRAC BIG:* Grants for hardware prototyping (up to Rs 10 L) and biotech (up to Rs 50 L).
+- *Tax & Accounting:* Under Section 2(24)(xviii) of the Income-tax Act, 1961 (and Income-tax Act, 2025 equivalent), government grants are generally taxable as income unless credited to asset cost u/s 43(1). Under AS 12 / Ind AS 20, revenue grants match expenses, capital grants adjust asset value or deferred income.
+
+*3. Practical CA Angle*
+- *Services:* Grant-readiness review, projection modeling, CA-certified Utilization Certificates (UCs), grant compliance audits.
+- *Indicative Fee Range:*
+  - Financial projections & application structuring: Rs 15,000 – Rs 35,000.
+  - CA Utilization Certificate per milestone: Rs 7,500 – Rs 20,000.
+  _(Note: Fees are purely indicative.)_
+
+*4. Key Watch-outs*
+- *ICAI Fee Rule:* CAs cannot charge success fees or percentage fees for grant assistance (Clause 10, Part I, First Schedule). Fixed/time fees only.
+- *Taxability:* Ensure founders budget for tax liability on taxable grants.
+- *Segregated Tracking:* Advice clients to maintain dedicated bank accounts for grant tracking.
+
+*5. 15-Minute Client Action*
+Draft an educational LinkedIn post explaining key financial documentation required for TANSEED and SISFS grant applications in Tamil Nadu without directly soliciting clients.
+
+*Digital Rupee Today*
+RBI's CBDC Concept Note distinguishes between account-based (identity verified, used in wholesale e₹-W) and token-based (cryptographic proof, cash-like anonymity used in retail e₹-R) design choices. For CAs, token-based retail e₹ requires distinct cash-reconciliation procedures compared to bank account balances.
+
+*Sources:*
+- https://startuptn.in
+- https://seedfund.startupindia.gov.in
