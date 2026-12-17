@@ -1,0 +1,36 @@
+*Day 34: Term Sheet Core Clauses (Seed Funding)*
+
+When a seed-stage startup receives a term sheet, founders often fixate solely on headline valuation. As a CA, your real value lies in deconstructing five economic and control clauses before they become binding obligations in the Share Subscription and Shareholders' Agreement (SSHA).
+
+*1. Liquidation Preference (Liq Pref)*
+- *1x Non-Participating:* Standard and fair. Investor gets the higher of 1x their invested capital OR their pro-rata common equity share.
+- *Participating ('Double-Dip'):* Investor takes back 1x their investment *plus* their full pro-rata share of remaining proceeds. Push back hard against this at seed stage.
+
+*2. Anti-Dilution Protection*
+- Protects investors in a 'down round'.
+- *Broad-based Weighted Average:* Standard market norm in India. Adjusts the conversion ratio of CCPS based on relative valuation and existing share base.
+- *Full Ratchet:* Dangerous. Reprices past shares fully to the new down-round price, heavily diluting founders. Always reject full ratchet.
+
+*3. ESOP Pool Mechanics*
+- Does the 10% ESOP pool come from *pre-money* or *post-money* valuation?
+- If pre-money (standard investor demand), 100% of the dilution hits existing founders immediately before the investor checks in. Model this on Excel to show the founder the true effective pre-money valuation.
+
+*4. Protective Provisions (Reserved Matters)*
+- Veto rights granted to incoming investors over operational and capital matters.
+- Set sensible monetary thresholds (e.g., debt above Rs. 25-50 lakhs, capex above Rs. 20 lakhs) so normal business operations are not held hostage by board approvals.
+
+*5. Drag-Along & Tag-Along*
+- *Tag-Along:* Essential founder/minority protection. If majority sells, founders have the right to join the sale on identical terms.
+- *Drag-Along:* Investor compels others to sell in a full buyout. Must include minimum floor price and require prior founder consent at seed stage.
+
+*The CA Service & Pricing:*
+Deliverable: Term sheet clause-by-clause commentary + Exit waterfall model.
+Indicative fee: Rs. 25,000 to Rs. 60,000 per term sheet review for seed deals.
+
+*Digital Rupee today:*
+No new RBI circular issued on e-Rupee in the past 30 days (verified up to mid-December 2026).
+*Legal basis (RBI Act depth):* Finance Act, 2022 amended Section 2(aiv), Section 22, and Section 26 of the RBI Act, 1934. The key structural nuance: e₹ represents a direct liability of the Reserve Bank under Section 34 (Issue Department), making it sovereign cash, unlike commercial bank account balances which carry bank credit risk. For CAs, this zero-counterparty risk distinction makes e₹ an ideal rail for instant cap-table escrow settlements.
+
+*Sources:*
+- Companies Act, 2013: https://www.mca.gov.in
+- RBI Act, 1934: https://www.rbi.org.in
