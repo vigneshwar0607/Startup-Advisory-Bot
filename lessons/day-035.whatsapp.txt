@@ -1,0 +1,30 @@
+*Day 35: Week 5 Revision Quiz — Seed Funding & Valuation*
+
+Week 5 covered the practical path from informal checks to structured seed rounds. Here is your quick recap and 10-question self-audit.
+
+*Key Takeaways Recap:*
+- *Instruments:* CCPS remains the institutional standard. Convertible Notes (CNs) are strictly restricted to DPIIT-recognised private companies (minimum investment of Rs 25 lakh per tranche, maximum 10-year tenure).
+- *Deposit Trap:* Private companies cannot take loans from friends. Loans from directors are exempt only with a written declaration of own funds. Loans from a director's relative are exempt under Rule 2(1)(c)(viii) of Deposit Rules only if accompanied by a non-borrowed fund declaration.
+- *Section 42:* Private placement mandates an offer letter (PAS-4), a separate bank account, return of allotment (PAS-3 within 15 days), and valuation dated within 30 days prior to the EGM.
+- *Grants:* Startup India Seed Fund Scheme (SISFS) offers up to Rs 20 lakh grant and up to Rs 50 lakh debt/convertibles through incubators. StartupTN's TANSEED offers Rs 10 lakh to Rs 15 lakh seed grants.
+- *Term Sheets:* Most commercial terms are non-binding. Exclusivity, confidentiality, and governing law are binding. Watch out for 1x participating liquidation preference—founders must push for 1x non-participating.
+
+*10-Question Revision Blitz:*
+1. Minimum CN investment per investor per tranche? -> Rs 25 lakh.
+2. Can a private startup take an unsecured loan from a director's brother? -> Yes, provided he gives a written declaration that funds are not borrowed (Rule 2(1)(c)(viii)).
+3. Deadline for filing Form PAS-3 after private placement allotment? -> 15 days.
+4. Maximum grant for proof of concept under SISFS? -> Rs 20 lakh.
+5. Standard TANSEED grant amount from StartupTN? -> Rs 10 lakh (Rs 15 lakh for special/women-led categories).
+6. What does an investor get in a 1x non-participating liquidation preference? -> Higher of 1x original investment plus declared unpaid dividends, OR pro-rata common share value.
+7. Which term sheet clauses are legally binding? -> Confidentiality, Exclusivity, Governing Law/Jurisdiction.
+8. Who must sign a valuation report for Section 62(1)(c) preferential allotment? -> IBBI Registered Valuer.
+9. How is equity value calculated in the First Chicago Method? -> Probability-weighted average of present values across Bull, Base, and Bear scenarios.
+10. Can a non-DPIIT registered private company issue Convertible Notes? -> No.
+
+*Digital Rupee today:*
+No new RBI circulars on e-Rupee were issued in the last 30 days; pilot expansion continues. 
+In e₹'s two-tier architecture, Tier 2 commercial banks act merely as distribution and KYC nodes. Unlike commercial bank deposits, e₹ tokens held in wallets do not sit on the commercial bank's balance sheet and carry zero bank credit risk—they are direct sovereign liabilities of the RBI.
+
+Sources:
+- https://www.mca.gov.in
+- https://www.rbi.org.in
