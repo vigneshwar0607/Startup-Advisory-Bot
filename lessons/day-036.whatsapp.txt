@@ -1,0 +1,37 @@
+*Day 36: Cap Table & Dilution Modelling Across Rounds*
+
+Most early-stage founders misunderstand valuation math. When an investor offers "INR 10 Crore post-money for 20% dilution with a 10% unallocated ESOP pool," founders assume they are giving away 20%. In reality, if the ESOP pool is created *pre-money*, the dilution hits existing founders alone, reducing their stake far more than expected.
+
+*Key Cap Table Mechanics:*
+- *Pre-Money vs. Post-Money:* Investment Amount = Post-Money Valuation minus Pre-Money Valuation. Investor Ownership % = Investment Amount / Post-Money Valuation.
+- *Fully Diluted Share Capital (FDSC):* Includes issued equity shares, converted preference shares (CCPS), unallocated ESOP pools, and granted but unexercised options.
+- *The ESOP "Pre-Money" Trap:* Investors usually mandate that a 10%–15% ESOP pool must exist *prior* to their investment. This forces founders to absorb 100% of the option pool dilution before the new money enters.
+
+*Worked Example Across Two Stages:*
+1. *Incorporation:* 
+Founders hold 1,00,000 equity shares (100.00%).
+
+2. *Seed Round:*
+- Pre-money valuation: INR 8 Crore.
+- New investment: INR 2 Crore (Post-money = INR 10 Crore; Investor gets 20%).
+- Condition: 10% post-round ESOP pool created *pre-money*.
+- Effective founder ownership post-round: 70%.
+- Math: Founders = 70,000 effective shares (70%), Investor = 20,000 shares (20%), ESOP Pool = 10,000 options (10%). Total FDSC = 1,00,000 equivalent units.
+- Founders absorbed 30% dilution even though the headline investor cheque bought 20%.
+
+*The CA Advisory Service:*
+- *Deliverables:* Multi-round dynamic Excel cap table model, conversion sensitivity tables (for SAFEs/CCPS/i-CONs), and share allotment reconciliation for Form PAS-3 / SH-7.
+- *Indicative Fees:* INR 15,000 to INR 45,000 for a dynamic multi-round simulation model, or bundled into transaction advisory.
+
+*Watch-outs:*
+- Stamp duty & Authorized Capital: Forgetting to expand authorized share capital (Form SH-7) and pay state stamp duty (e.g., Tamil Nadu rates) before allotment.
+- Rounding Errors: Fractional share allocations in CCPS conversion ratios. Always specify in the SHA that fractions are rounded down or settled in cash.
+- Under Income-tax Act, 2025 (effective 1 April 2026), ensure share issuance valuations align with regulatory filings to avoid mischaracterization disputes.
+
+*Digital Rupee Today:*
+No verified RBI circulars on e₹ were issued in the last 30 days.
+*Concept:* e₹ tokens are fixed-denomination digital bearer instruments (50p, ₹1, ₹2, ₹5, ₹10, ₹20, ₹50, ₹100, ₹200, ₹500) bearing unique serial numbers signed by RBI. Unlike bank balances which are ledger entries, an e₹ wallet stores these cryptographic tokens locally or in custodial architecture. For CAs, auditing token custody and reconciling wallet transfers eliminates settlement float in corporate treasury.
+
+Sources:
+- https://www.mca.gov.in
+- https://www.rbi.org.in
