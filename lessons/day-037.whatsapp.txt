@@ -1,0 +1,30 @@
+*Day 37: Financial Modeling and Pitch Deck Financial Review*
+
+Most early-stage founders build financial projections backward: they pick an attractive valuation or target revenue (e.g., INR 10 Crores in Year 3) and spread numbers across rows using arbitrary monthly percentage increases. Angel investors and micro-VCs spot this immediately. 
+
+As a CA, your job is not graphic design; your job is financial credibility. You turn a founder's narrative into a defensible, driver-based 3-statement model and ensure the pitch deck matches the math.
+
+*Key Pillars of a Seed Financial Model:*
+- *Driver-based revenue:* Do not use flat 15% month-on-month growth. Use drivers: Traffic -> Conversion Rate -> Paid Customers -> Average Order Value (or ARPU) -> Monthly Churn.
+- *Headcount schedule:* In early-stage startups, 60% to 80% of operating expenditure is payroll. Tie hiring to revenue milestones, including employer EPF, gratuity provisions, and recruiter/equipment onboarding costs.
+- *Working capital reality:* Models frequently assume instant cash collection. Account for debtor days, GST payment timing (20th of the following month), and payment gateway settlement lags (T+2).
+- *Runway and the "Ask":* If the deck asks for INR 2.5 Crores, the model must prove that this capital funds at least 18 to 24 months of runway, reaching a clear valuation inflection point (e.g., hitting INR 15 Lakhs MRR).
+
+*Deck vs. Model Audit Points:*
+- Deck "Use of Funds" pie chart must match the model's budget allocations exactly.
+- Burn rate stated on the deck summary must match the monthly cash outflow on the Cash Flow Statement.
+- Unit economics (CAC and LTV) on the slide must reflect actual blended marketing and customer retention costs from the spreadsheet.
+
+*Indicative CA Practice Metrics:*
+- Seed Model Build (3-statement, monthly for 24 months, annual for 3 years): INR 35,000 to INR 75,000.
+- Financial Model & Pitch Deck Audit: INR 15,000 to INR 25,000.
+
+*Today's 15-Minute Action:*
+Draft a short 5-point "Seed Pitch Deck Financial Hygiene Checklist" (checking runway math, GST drag, driver-based logic, hiring loads, and unit economics) and send it via email to a program manager at a local incubator (such as IIT Madras Incubation Cell or a private hub) as a value-add resource.
+
+*Digital Rupee today:*
+No new circulars issued by RBI in the past 30 days. On privacy: e₹ uses a token-based architecture rather than account-based records. Low-value transactions preserve cash-like anonymity because commercial banks do not maintain centralized ledger entries for every peer-to-peer token transfer, balancing user privacy with PMLA compliance. For CAs, this distinction dictates how startup clients build audit trails and cash-reconciliation modules in accounting software.
+
+Sources:
+- Startup India: https://www.startupindia.gov.in
+- Reserve Bank of India: https://www.rbi.org.in
