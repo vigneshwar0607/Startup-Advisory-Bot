@@ -1,0 +1,25 @@
+*Day 38: Private Placement Process Step-by-Step (PAS-4 to PAS-3)*
+
+When a private limited startup raises seed equity or convertible notes/CCPS from angel investors, it must strictly follow the Private Placement route under Section 42 of the Companies Act, 2013 read with Rule 14 of the PAS Rules, 2014. Slip up here, and MCA can deem it an illegal public offer with crippling penalties.
+
+*1. Step-by-Step Statutory Flow*
+- *Valuation & Board Approval:* Obtain a valuation report from an IBBI Registered Valuer. Convene a Board meeting to approve the offer, valuation, draft offer letter (PAS-4), and call an EGM.
+- *Shareholder Approval:* Pass a Special Resolution in EGM. File *Form MGT-14* within 30 days with the RoC (crucial: file before issuing PAS-4).
+- *Issue PAS-4 & Maintain PAS-5:* Send addressed offer letters in Form PAS-4 (electronically or in writing) within 30 days of recording names. Maintain a complete register of offer letters in Form PAS-5. Max 200 offerees in an FY (excluding QIBs and ESOPs).
+- *Separate Bank Account:* Open a dedicated bank account in a Scheduled Commercial Bank. All application monies must come strictly from the proposed allottee's bank account via banking channels.
+- *60-Day Allotment Clock:* Allot securities within 60 days of receiving application money. If you fail to allot within 60 days, refund within the next 15 days; otherwise, pay 12% p.a. interest from the 60th day.
+- *Filing PAS-3 before Utilisation:* File Return of Allotment in *Form PAS-3* within 15 days of allotment. *You cannot touch or utilise the funds until PAS-3 is successfully filed.*
+- *Issue Certificates:* Issue share certificates in Form SH-1 within 2 months of allotment (or credit demat).
+
+*2. Penalties to Warn Clients About*
+Violating Section 42 carries a penalty up to the amount raised or Rs. 2 Crore (whichever is lower), plus refunding all funds to investors at 12% p.a. interest. Further, publishing ads or passing information to general public treats it as a deemed public issue.
+
+*3. Practical CA Deliverable & Indicative Fee*
+A CA delivers an end-to-end "Private Placement Secretarial & Valuation Dossier" (Drafting resolutions, PAS-4, PAS-5, PAS-3 filing, coordination for separate bank account). Indicative advisory fee: Rs. 35,000 to Rs. 75,000 per round depending on complexity.
+
+*Digital Rupee today:*
+No major regulatory changes reported by RBI in the past 30 days. Concept: Offline e₹ deep-dive. To prevent "double-spending" when neither sender nor receiver has internet, RBI and participating banks evaluate hardware-based Secure Elements (SE) and Trusted Execution Environments (TEE) on smartphones or SIMs (eUICC). A tamper-resistant local counter increments each transaction cryptographically, enforcing strict local balance limits and requiring periodic online reconciliation. Vital for startups building payment gateways or rural POS devices.
+
+Sources:
+- mca.gov.in (Companies Act, 2013, Section 42)
+- rbi.org.in (Digital Rupee Concept Note)
