@@ -1,0 +1,30 @@
+*Day 39: Issuing CCPS and CCDs — Approvals, Terms, and Filings*
+
+Seed and early-stage startup rounds in India overwhelmingly use Compulsorily Convertible Preference Shares (CCPS) or Compulsorily Convertible Debentures (CCDs). Issuing them involves a precise statutory sequence under the Companies Act, 2013. A single skipped step can invalidate the allotment or trigger penalties.
+
+*1. Statutory Framework*
+- *CCPS:* Section 55 (Preference Shares), Section 62(1)(c) (Preferential Allotment), and Section 42 (Private Placement).
+- *CCDs:* Section 71 (Debentures), Section 62(3) / 62(1)(c), and Section 42.
+
+*2. The Mandatory Sequence*
+- *Articles Check:* AoA must expressly authorize preference share and debenture issuances. If absent, amend the AoA first (Special Resolution via MGT-14).
+- *Valuation Report:* Obtain a registered valuer report determining the fair market value (and floor conversion price).
+- *Board Meeting 1:* Approve terms, valuation, draft offer letter (PAS-4), and call the EGM.
+- *Shareholder Approval (EGM):* Pass a Special Resolution under Section 42 and Section 62(1)(c). For CCPS, include terms under Section 55. For CCDs, ensure terms are approved under Section 62(3) so future conversion does not require another shareholder vote.
+- *File Form MGT-14:* Must be filed within 30 days of the EGM *before* circulating the offer letter.
+- *Issue Form PAS-4 & Maintain PAS-5:* Private Placement Offer Letter is sent only to identified offerees.
+- *Separate Bank Account:* Subscription money must come from the investor's bank account into a dedicated, separate bank account in a scheduled bank. Never use the operating account.
+- *Board Meeting 2 (Allotment):* Allot within 60 days of receiving subscription money. Failure means refunding within 15 days or paying 12% interest p.a. under Section 42(6).
+- *File Form PAS-3:* Return of allotment filed within 15 days of allotment.
+- *Stamp Duty & Share Certificates:* Pay state stamp duty and issue certificates within 2 months (shares) or 6 months (debentures).
+
+*3. Typical Fee Range (Indicative)*
+- End-to-end secretarial and regulatory handling for a domestic CCPS/CCD round: INR 40,000 to INR 80,000 (excluding valuer and ROC filing fees). If FDI is involved (FC-GPR on RBI FIRMS), add INR 25,000 to INR 50,000.
+
+*4. Digital Rupee Today*
+No new official RBI e₹ announcements were identified in the past 30 days.
+*Programmable e₹ (Deep Dive):* Programmability can execute logic at the wallet level (smart contracts embedded in token rules) rather than relying on external banking rails. In funding rounds, an investor could transfer e₹ tied to automated milestone conditions (e.g., proof of MCA PAS-3 filing hash releasing tranches), effectively removing intermediary escrow agent fees.
+
+Sources:
+- MCA Private Placement Rules: https://www.mca.gov.in
+- RBI FIRMS: https://firms.rbi.org.in
