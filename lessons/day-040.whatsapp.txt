@@ -1,0 +1,36 @@
+*Startup Advisory — Day 40: Due Diligence Checklists*
+(Vendor-Side vs Buy-Side)
+
+*1. What is Due Diligence in Seed Rounds?*
+Due diligence (DD) is the rigorous verification of a startup's legal, financial, tax, and operational affairs.
+- *Vendor Due Diligence (VDD):* Commissioned by the startup before raising funds. It acts as a dry run to identify missing compliances, clean up the cap table, reconcile books, and avoid valuation haircuts during talks.
+- *Buy-Side Due Diligence:* Commissioned by incoming angel syndicates or seed VCs to verify representations, uncover unrecorded liabilities, and identify condition-precedent (CP) items before funding.
+
+*2. Where Startups Get Trapped*
+- *MCA Filings:* Missing PAS-3 (return of allotment), delayed MGT-14 for board approvals, or unpaid stamp duty on share certificates.
+- *Tax Mismatches:* Unreconciled GST input tax credit (GSTR-2B vs GSTR-3B) and pending TDS defaults (Form 26AS/TRACES notices).
+- *IP Ownership:* Source code or branding created by freelance developers without signed intellectual property assignment agreements.
+- *Related-Party Loans:* Unsecured advances from directors without formal board approvals or documentation under Companies Act, 2013 rules.
+
+*3. High-Priority Checklist for CAs*
+- Corporate: Incorporation docs, MOA/AOA, SH-7, PAS-3, updated registers of members and directors.
+- Financial: Bank statements reconciled with Tally/Zoho, debtor aging, monthly burn analysis.
+- Tax & Labour: Active GST/TDS registrations, PF/ESI challans, PT filings, advance tax records.
+- Contracts: Founder agreements, customer contracts, key vendor terms, employee offer letters with non-disclosure and non-compete clauses.
+
+*4. Practical CA Service & Fees*
+Offer an "Investor-Readiness Health Check" (VDD).
+- Deliverables: Red flag matrix, clean Virtual Data Room (VDR) folder structure, statutory reconciliation report.
+- Indicative fee (seed stage, India): Rs 40,000 to Rs 90,000 for vendor-side review; Rs 50,000 to Rs 1,25,000 for buy-side investor DD (indicative only).
+
+*5. Digital Rupee Today*
+- News: No new RBI press release or circular on eRupee was issued in the last 30 days (as of 23 December 2026).
+- Concept (Paying UPI QR with eRupee - Revisit 2): When an eRupee wallet scans a standard UPI QR, the system parses the merchant VPA. If the merchant does not hold an eRupee wallet, the acquiring bank redeems the digital tokens instantly in the background and settles fiat funds via standard UPI settlement rails into the merchant bank account.
+- Why it matters: Startups get instant token settlement without interchange deductions or merchant-side wallet friction.
+
+*6. 15-Minute Action*
+Draft a 1-page PDF checklist titled "10 Common Diligence Blockers for Seed Funding" and share it with an incubator manager or two existing founders as a technical update.
+
+Sources:
+- https://www.mca.gov.in
+- https://www.rbi.org.in
