@@ -1,0 +1,26 @@
+*Startup Advisory — Day 42: Week 6 Revision Quiz & Key Concepts Recap*
+
+Today is our Week 6 revision day. We recap cap tables, pitch deck reviews, private placement mechanics, CCPS issuance, due diligence, and venture debt.
+
+*Key Concepts Recap*
+- *Cap Table & Dilution:* Post-money valuation = Pre-money + Investment. Creating an ESOP pool pre-money dilutes founders before the investor enters; creating it post-money dilutes everyone proportionately.
+- *Private Placement (s. 42 & s. 62(1)(c)):* Requires Special Resolution (MGT-14 within 30 days), private placement offer letter (PAS-4), separate bank account for application money, allotment within 60 days, and Return of Allotment (PAS-3) within 15 days of allotment.
+- *CCPS Mechanics:* Terms of conversion (ratio, trigger events, anti-dilution clauses) must be embedded in the Articles of Association (AoA) via SH-7 and Special Resolution. Valuation must be issued by an IBBI Registered Valuer for Companies Act and a Merchant Banker for FEMA/FDI rules.
+- *Due Diligence (DD):* Buy-side DD protects the investor from hidden liabilities. Vendor-side DD prepares the startup by cleaning up corporate records, ESOP grants, IP assignments, and tax filings before investors start looking.
+- *Venture Debt & CGSS:* Venture debt provides non-dilutive capital alongside equity rounds, usually structured with 1-2% warrant coverage. DPIIT's Credit Guarantee Scheme for Startups (CGSS) provides portfolio/individual guarantee coverage up to Rs 10 crore without physical collateral.
+
+*Practical CA Angle*
+- Services: Turnkey Seed Funding Advisory & Compliance Audit.
+- Typical Deliverables: Pre/Post-deal Cap Table, PAS-4 offer document package, Board/EGM resolutions, Valuation coordination, DD Readiness Report.
+- Fee Range: Rs 50,000 – Rs 2,500,000 depending on deal complexity and valuation scale (indicative).
+
+*15-Minute Action*
+Send a 1-page "Seed Funding Statutory Timelines Checklist" to one startup incubator manager in Chennai (e.g., IIT Madras Incubation Cell or local hub) via email or LinkedIn as a free educational resource for their founders.
+
+*Digital Rupee Today*
+RBI continues pilot testing e₹-Wholesale (e₹-W) for inter-bank call money and G-Sec settlement. Tokenized e₹-W enables real-time Delivery vs Payment (DvP) settlement using central bank tokens, eliminating clearing-house net settlement lag and reducing intra-day counterparty credit risk.
+_Why it matters:_ Fintech clients designing institutional treasury or payment infrastructure can leverage instant finality to eliminate collateral lock-ups.
+
+*Sources for verification:*
+- mca.gov.in (Companies Act 2013, s. 42, s. 62, PAS Rules)
+- rbi.org.in (FEMA Pricing Guidelines & e₹-Wholesale Pilot updates)
