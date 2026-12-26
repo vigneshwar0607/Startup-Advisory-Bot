@@ -1,0 +1,31 @@
+*Startup Advisory — Day 43: SEBI Merchant Bankers*
+
+*1. The Core Point*
+Many founders assume a Chartered Accountant can sign every valuation report. Under Rule 11UA of the Income-tax Rules (evaluating share premium under Section 56(2)(viib) of the Income-tax Act, 1961), a discounted cash flow (DCF) valuation for unquoted equity shares can *only* be issued by a SEBI-registered Category I Merchant Banker. A CA's role is to prepare the financial model, compile historical restatements, and partner with the Merchant Banker.
+
+*2. Who is a Merchant Banker?*
+Governed by the SEBI (Merchant Bankers) Regulations, 1992, these intermediaries manage public issues, rights issues, private placements, and corporate restructuring.
+- *Net Worth Mandate:* SEBI requires Category I Merchant Bankers to maintain a minimum net worth of INR 5 crore (unverified — check official source for recent revision proposals).
+- *Exclusivity:* SEBI phased out Categories II, III, and IV for fresh registrations; all active players operate under Category I.
+- *Key Startup Roles:*
+  - Issuing Rule 11UA DCF valuation reports for equity fundraises at a premium.
+  - Acting as Lead Manager for SME IPOs on NSE Emerge and BSE SME.
+  - Due diligence and drafting Draft Red Herring Prospectuses (DRHP).
+
+*3. Practical CA Angle*
+- *The Service:* Valuation structuring, SME IPO readiness, and due diligence liaison.
+- *Deliverables:* Restated financial statements (3 years), business plan financial model, and supporting documentation dossier for the Merchant Banker's sign-off.
+- *Indicative Fees:*
+  - Rule 11UA financial modelling and MB coordination: INR 60,000 to INR 1,50,000 (indicative).
+  - SME IPO financial preparation and restatements: INR 5,00,000 to INR 12,00,000 (indicative).
+
+*4. Key Watch-out*
+Never sign a DCF valuation for Rule 11UA yourself. The Central Board of Direct Taxes (CBDT) withdrew the power of CAs to sign DCF valuations under Rule 11UA in May 2018. If a CA signs it, the assessing officer can discard the report, assess the entire premium as income, and levy tax plus interest.
+
+*5. Digital Rupee Today*
+No major RBI e₹ circular was issued in the last 30 days. 
+India is actively integrating with Project Nexus (conceptualised by the BIS Innovation Hub), linking domestic instant payment systems (like UPI and CBDC rails) across ASEAN nations. Unlike multi-currency hub models like Project mBridge, Nexus operates as a standardized multilateral connectivity scheme, routing domestic payments cross-border in seconds. For startups, this architecture will eliminate 3-5% FX correspondent banking fees on SaaS exports.
+
+*Sources:*
+- SEBI Regulations: https://www.sebi.gov.in
+- RBI Cross-Border Initiatives: https://www.rbi.org.in
