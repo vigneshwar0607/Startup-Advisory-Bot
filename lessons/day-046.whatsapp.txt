@@ -1,0 +1,37 @@
+*Day 46: SME IPO Platforms (NSE Emerge & BSE SME)*
+
+For growing startups and traditional SMEs hitting Rs 15-50 Cr revenue, private VC equity is not the only path. The SME exchange platforms—NSE Emerge and BSE SME—provide public market listing with lower compliance overhead than the main board.
+
+*Key Regulatory Pillars (SEBI ICDR Chapter IX):*
+- *Capital Ceiling:* Post-issue paid-up equity capital must not exceed Rs 25 Crore. (If it exceeds Rs 25 Cr, the issuer must list on the Main Board).
+- *Track Record:* Minimum 3 years of operational history.
+- *Financial Health:* Positive operating profit (EBITDA) in at least 2 of the last 3 financial years; positive net worth.
+- *Underwriting:* 100% underwritten issue. The lead merchant banker must compulsorily underwrite at least 15% on its own book.
+- *Market Making:* Mandatory market making for 3 years from the date of listing.
+- *Minimum Application Size:* Fixed at Rs 1,00,000 to keep retail day-traders out and ensure participation by informed investors.
+- *Minimum Allottees:* Minimum 50 investors.
+
+*Recent Tightening:*
+To curb speculative shell listings, exchanges introduced stricter oversight:
+- Listing-day price discovery capped at 90% over the issue price.
+- Stricter scrutiny of pre-IPO turnover spikes, related-party transactions, and auditor credibility.
+- Auditor must hold a valid Peer Review certificate issued by ICAI.
+
+*The CA Advisory Opportunity:*
+Startups cannot hire a Merchant Banker directly without financial readiness. A CA prepares the base:
+1. Converting financial statements into SEBI-compliant Restated Financial Statements (last 3 years).
+2. Fixing internal controls, clean-up of director loans, and related-party balances.
+3. Advising on capital restructuring (bonus issues, conversion of loans) before filing the Draft Red Herring Prospectus (DRHP).
+_Indicative Fee:_ Rs 4,00,000 to Rs 10,00,000 for pre-IPO financial restatement and diligence support.
+
+*Today's 15-Minute Action:*
+Draft an educational 1-page "SME IPO Readiness Scorecard" (covering net worth, 3-year EBITDA, auditor peer-review status, and working capital) and email it to two SME founders in your network as an informational update.
+
+*Digital Rupee Today:*
+No major regulatory changes or data releases were issued by the RBI regarding e₹ over the last 30 days.
+_Deep-Dive Concept:_ Corporate e₹ wallets are subject to strict Prevention of Money Laundering Act (PMLA) norms. Unlike basic low-value consumer wallets (capped at Rs 10,000 with basic OTP/minimum KYC), corporate e₹ wallets require full institutional KYC, beneficial ownership verification (thresholds under PMLA Rules), and transaction monitoring by intermediary banks. For CAs, audit testing must confirm that corporate e₹ transactions are mapped to real-time treasury logs without unverified wallet-to-wallet leakages.
+
+*Sources:*
+- sebi.gov.in (SEBI ICDR Regulations, Chapter IX)
+- nseindia.com (NSE Emerge Eligibility Criteria)
+- bseindia.com (BSE SME Listing Norms)
