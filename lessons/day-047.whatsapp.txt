@@ -1,0 +1,34 @@
+*Day 47: SME IPO Process & Merchant Banker's Role*
+
+An SME IPO (on BSE SME or NSE Emerge) operates under Chapter IX of SEBI (ICDR) Regulations, 2018. Unlike mainboard IPOs, SEBI does not vet the offer document; the stock exchange conducts the review. However, the regulatory rigour shifts heavily onto the Merchant Banker (Lead Manager), creating major advisory opportunities for CAs.
+
+*1. The Three Pillars of the Merchant Banker's Role*
+- *Due Diligence:* The MB investigates corporate records, material contracts, litigation, and financials, issuing a statutory Due Diligence Certificate to the exchange.
+- *Compulsory 100% Underwriting:* By law, an SME IPO must be 100% underwritten. The lead merchant banker must underwrite at least 15% of the total issue size on its own book.
+- *Market Making (3 Years):* The MB arranges a market maker for at least 3 years from listing. The market maker provides two-way quotes to ensure liquidity, holding minimum inventory under stock exchange guidelines.
+
+*2. The CA's Role & Revenue Stream*
+Merchant bankers rely on independent CAs for:
+- Restatement of financial statements (3 financial years) in line with ICDR requirements.
+- Peer Review Auditor reporting (auditor issuing restated reports must hold a valid ICAI Peer Review certificate).
+- Key certifications: net worth, working capital requirements, utilization of prior funding, and tax litigation summary.
+- Typical advisory fees: Rs. 4,00,000 to Rs. 12,00,000 depending on issue size and state of past books.
+
+*3. Key SME IPO Thresholds*
+- Post-issue paid-up capital must not exceed Rs. 25 crore.
+- Minimum application size: Rs. 1,00,000 to Rs. 1,25,000 per lot (or higher if revised exchange norms apply).
+- Minimum allottees: 50 investors.
+- Minimum dilution: At least 25% (or applicable sliding scale under SCRR Rule 19(2)(b)).
+
+*4. Common Watch-outs*
+- *Unqualified auditor:* Financials restated by a non-peer-reviewed auditor will be rejected outright by the exchange.
+- *Related party transactions:* Undocumented promoter loans or unbenchmarked group leases delay clearance.
+- *Working capital assumptions:* Aggressive debtor projections without historical backing trigger severe exchange queries.
+
+*Digital Rupee today:*
+RBI has released no new operational changes for e₹ in the past 30 days (as of late December 2026).
+_Why e₹ pays no interest (revisit 2):_ Deep structural risk. If a central bank digital currency bore interest, during financial stress depositors would pull deposits from commercial banks into default-free central bank liabilities in milliseconds. By keeping e₹ non-interest bearing, commercial banks retain their primary lending base, preserving the credit creation engine of the economy. For CAs, this keeps working capital lines anchored at commercial banks rather than moving to sovereign digital wallets.
+
+Sources:
+- https://www.sebi.gov.in
+- https://www.nseindia.com
