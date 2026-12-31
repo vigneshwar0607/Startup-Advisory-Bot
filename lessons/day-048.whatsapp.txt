@@ -1,0 +1,37 @@
+*Startup Advisory — Day 48: Main-board IPO for New-Age Startups (SEBI ICDR, DRHP & KPIs)*
+
+Can a loss-making tech startup list on the Main Board of NSE or BSE? Yes, under SEBI ICDR Regulations. Here is what a CA needs to know.
+
+*1. Entry Routes under SEBI ICDR Regulations, 2018*
+- *Profitability Route (Regulation 6(1))*: Requires net tangible assets of Rs 3 crore, net worth of Rs 1 crore in each of 3 preceding years, and average pre-tax operating profit of Rs 15 crore over preceding 3 years.
+- *QIB Route (Regulation 6(2))*: If unprofitable (common for tech startups), the company can list provided at least 75% of the net offer to public is allocated to Qualified Institutional Buyers (QIBs).
+
+*2. Draft Red Herring Prospectus (DRHP) & Financial Restructuring*
+- Capital structure cleanup: Converting all CCPS/CCDs into equity shares prior to filing DRHP.
+- Restating financial statements for 3 years under Ind AS with audit reports by a peer-reviewed auditor.
+
+*3. Lock-in Provisions*
+- *Promoter Shareholding*: Minimum Promoters' Contribution (20%) is locked in for 18 months (or 3 years depending on project object); excess promoter holding is locked in for 6 months.
+- *Non-Promoter Pre-issue Holding*: Locked in for 6 months (with exemptions for registered AIFs/VCs holding shares over 1 year).
+
+*4. KPI Disclosures*
+- SEBI mandates disclosure of key operational metrics (e.g., CAC, LTV, GMV, Monthly Active Users) in the DRHP under the "Basis for Issue Price" section.
+- Issuers must compare KPIs with listed peers and past private funding valuation rounds.
+
+*Practical CA Role & Fees*
+- Roles: IPO readiness audit, Ind AS restatement, KPI verification certification, and peer-review audit support.
+- Indicative fee: Rs 15 lakh to Rs 35 lakh (indicative market fee for Main Board listing restatement and advisory; actual fees depend on complexity).
+
+*Watch-outs*
+- Ensure all convertible instruments (CCPS/CCDs) are converted into equity prior to DRHP filing.
+- Do not certify operational KPIs without validating raw source data and IT system audit logs.
+
+*15-Minute Client Action*
+Draft a text to a founder client outlining 3 financial hygiene steps needed 24 months before an IPO (Ind AS transition, clean cap table, ESOP pool setup).
+
+*Digital Rupee today*
+No major RBI e₹ operational updates were released in the last 30 days (as of 31 Dec 2026). On holding/transaction limits: RBI enforces zero-interest holding caps and daily transaction thresholds on CBDC wallets via bank apps to prevent bank disintermediation and systemic liquidity runs. CAs advising startups must note these limits when planning automated treasury disbursements.
+
+*Sources:*
+- https://www.sebi.gov.in
+- https://www.rbi.org.in
