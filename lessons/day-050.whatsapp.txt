@@ -1,0 +1,31 @@
+*Startup Advisory — Day 50: Rights Issues vs. Preferential Allotments*
+
+When a startup needs fresh capital from existing or incoming investors, it usually chooses between a *Rights Issue* (Section 62(1)(a)) and a *Preferential Allotment* / Private Placement (Section 62(1)(c) read with Section 42). Knowing where a SEBI Merchant Banker (MB) or Registered Valuer (RV) is required saves clients time and regulatory penalties.
+
+*1. Rights Issue (Sec 62(1)(a))*
+- Offered strictly pro-rata to existing shareholders.
+- No formal valuation report is mandated under the Companies Act, 2013 for domestic private companies.
+- However, if non-residents participate, FEMA pricing guidelines apply: issue price cannot be lower than fair market value (FMV) certified by a Chartered Accountant, Registered Valuer, or SEBI Merchant Banker.
+- Notice period: 7 to 30 days (can be reduced for private companies if 90% shareholders consent in writing).
+- Form PAS-3 filed within 30 days of allotment.
+
+*2. Preferential Allotment / Private Placement (Sec 62(1)(c) + Sec 42)*
+- Used for selective issuance to specific existing investors or new third parties.
+- Mandatory valuation report from an IBBI-registered valuer under Companies Act, 2013 (Rule 13 of Share Capital Rules).
+- When is a Merchant Banker mandatory?
+  a) Listed entities under SEBI ICDR Regulations.
+  b) Certain cross-border FEMA transactions where DCF valuation requires an MB or CA/RV.
+  c) Tax valuation under Rule 11UA (if unquoted shares are transferred or issued under specific non-resident/resident scenarios where DCF is adopted). Note: Angel tax under Section 56(2)(viib) was abolished from AY 2025-26, but FMV determination remains relevant for Section 56(2)(x) and FEMA.
+- Requires special resolution, PAS-4 offer letter, separate bank account, and PAS-3 return.
+
+*CA Advisory Scope & Indicative Fees*
+- Structuring route & drafting board/shareholder resolutions: Rs. 25,000 - Rs. 50,000.
+- End-to-end secretarial compliance & PAS-3 filing: Rs. 20,000 - Rs. 40,000.
+- Coordinating with MB/RV for pricing certificates: Rs. 15,000 - Rs. 30,000.
+
+*Digital Rupee Today*
+RBI's retail e₹ pilot continues without major circulars in the past 30 days (as of early Jan 2027). On government transfers, programmable e₹ allows purpose-bound disbursals (e.g., fertilizer subsidies, MSME tech grants). Unlike Direct Benefit Transfer (DBT) bank credits which can be withdrawn as unmonitored cash, programmable e₹ tokens carry smart contract logic allowing redemption only at authorized merchant terminals or for designated input purchases.
+
+*Sources:*
+- https://www.mca.gov.in
+- https://www.rbi.org.in
